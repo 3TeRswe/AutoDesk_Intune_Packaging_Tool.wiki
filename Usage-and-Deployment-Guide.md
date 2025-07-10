@@ -41,10 +41,14 @@ Or, if script execution is disabled:
 powershell.exe -ExecutionPolicy Bypass -File '.\AutoDesk_Package_Tool.ps1'
 ```
 
-4. Choose from the Autodesk packages listed in the `C:\Windows\Temp\AutoDesk\` folder by entering the corresponding number and pressing **Enter**.
+4. You can choose to generate the full package or just the PowerShell script (if you only want to test the installation scripts)
+
+<img width="428" height="238" alt="Package4" src="https://github.com/user-attachments/assets/68979de2-a215-49ce-af85-ab43ffbc9585" />
+
+5. Choose from the Autodesk packages listed in the `C:\Windows\Temp\AutoDesk\` folder by entering the corresponding number and pressing **Enter**.
 
 <img width="695" alt="powershell3" src="https://github.com/user-attachments/assets/bbe4acd8-239b-4974-917f-57ddda2c7cc1" />
 
-5. The script will compress the files and generate an `AppName_IntuneInfo.txt` file containing all the necessary information you need to create an Intune Application.
+6. The script will compress the files and generate an `AppName_IntuneInfo.txt` file containing all the necessary information you need to create an Intune Application.
 
 
