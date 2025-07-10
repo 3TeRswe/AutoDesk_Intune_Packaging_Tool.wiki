@@ -10,11 +10,11 @@
 
 4. Configure your package as desired.  
 5. Specify a package name. (We recommend using the format: **"AppName_Version"**, e.g., `AutoCAD_2026` or `AutoCAD_2025.1.2`.)
-6. Set the "Deployment image path" to C:\Windows\Temp\AutoDesk\<applicationname>
+```6. Set the "Deployment image path" to C:\Windows\Temp\AutoDesk\<applicationname>```
 
 <img width="954" height="659" alt="Package2" src="https://github.com/user-attachments/assets/c54437c8-1bad-4cc0-a098-32a3cafe62da" />
 
-6. Download the deployment file and run it on your Windows machine.  
+7. Download the deployment file and run it on your Windows machine.  
    This will extract all necessary files to:
 
 ```
