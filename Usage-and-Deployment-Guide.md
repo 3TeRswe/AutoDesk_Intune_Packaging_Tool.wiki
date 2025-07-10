@@ -27,6 +27,10 @@ or to bypass if scripts is disabled on this system
 powershell.exe  -ExecutionPolicy Bypass -File '.\AutoDesk_Package_Tool.ps1'
 <img width="694" alt="Powershell1" src="https://github.com/user-attachments/assets/1728383b-ca12-4672-9859-f8fae9d6b329" />
 
+shouse from Autodesk packages in the C:\Windows\Temp\AutoDesk\ folder, by selecting a number and then hit Enter key.
 
+<img width="695" alt="powershell3" src="https://github.com/user-attachments/assets/bbe4acd8-239b-4974-917f-57ddda2c7cc1" />
+
+The script will now compress the files and generate a appname_IntuneInfo.txt file with all nessasary information u need to crate a Intune Application
 
 
