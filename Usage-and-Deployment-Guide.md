@@ -6,12 +6,13 @@
 2. Select an application.
 3. Click **"Custom install"**.
 
-<img width="361" alt="Package1" src="https://github.com/user-attachments/assets/386febcd-1493-44f8-aab0-756dcbe13c19" />
+<img width="335" height="428" alt="Package1" src="https://github.com/user-attachments/assets/21817163-fca9-449f-a332-fb5020362c9f" />
 
 4. Configure your package as desired.  
 5. Specify a package name. (We recommend using the format: **"AppName_Version"**, e.g., `AutoCAD_2026` or `AutoCAD_2025.1.2`.)
+6. Set the "Deployment image path" to "C:\Windows\Temp\AutoDesk\<applicationname>" for conviniance
 
-<img width="889" alt="Package2" src="https://github.com/user-attachments/assets/86a2987c-9f7c-4cba-afad-c96379d0bf34" />
+<img width="954" height="659" alt="Package2" src="https://github.com/user-attachments/assets/c54437c8-1bad-4cc0-a098-32a3cafe62da" />
 
 6. Download the deployment file and run it on your Windows machine.  
    This will extract all necessary files to:
