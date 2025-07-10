@@ -1,6 +1,6 @@
-Usage and Deployment Guide:
+## Usage and Deployment Guide:
 
-Generate AutoDesk Deployment Package:
+# Generate AutoDesk Deployment Package:
 
 Login to AutoDesk, select a application, click "Custom install"
 
@@ -15,7 +15,8 @@ Download the deployent file and execute it on your Windows machine. This will ex
 
 <img width="465" alt="Package3" src="https://github.com/user-attachments/assets/58fc4551-9dbd-49b9-9131-e57892b6772d" />
 
-Creating Intune files with AutoDesk_Package_Tool.ps1:
+
+# Creating Intune files with AutoDesk_Package_Tool.ps1:
 
 Download .\AutoDesk_Package_Tool.ps1 file to some directory
 Start Powershell as "Administrator" privleges.
