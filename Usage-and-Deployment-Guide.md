@@ -1,36 +1,51 @@
-# Usage and Deployment Guide:
+# Usage and Deployment Guide
 
-## Generate AutoDesk Deployment Package:
+## Generate AutoDesk Deployment Package
 
-Login to AutoDesk, select a application, click "Custom install"
+1. Log in to AutoDesk.
+2. Select an application.
+3. Click **"Custom install"**.
 
 <img width="361" alt="Package1" src="https://github.com/user-attachments/assets/386febcd-1493-44f8-aab0-756dcbe13c19" />
 
-Configure you package as you like.
-Specify package name. (I recommend to use "AppName_Version", for example "AutoCAD_2026" or "AutoCAD_2025.1.2")
+4. Configure your package as desired.  
+5. Specify a package name. (We recommend using the format: **"AppName_Version"**, e.g., `AutoCAD_2026` or `AutoCAD_2025.1.2`.)
 
 <img width="889" alt="Package2" src="https://github.com/user-attachments/assets/86a2987c-9f7c-4cba-afad-c96379d0bf34" />
 
-Download the deployent file and execute it on your Windows machine. This will extracet all nessassary files to C:\Windows\Temp\AutoDesk\"applicationname".
+6. Download the deployment file and run it on your Windows machine.  
+   This will extract all necessary files to:
 
+```
+C:\Windows\Temp\AutoDesk\<applicationname>
+```
 <img width="465" alt="Package3" src="https://github.com/user-attachments/assets/58fc4551-9dbd-49b9-9131-e57892b6772d" />
 
 
-## Creating Intune files with AutoDesk_Package_Tool.ps1:
+## Creating Intune Files with `AutoDesk_Package_Tool.ps1`
 
-Download .\AutoDesk_Package_Tool.ps1 file to some directory
-Start Powershell as "Administrator" privleges.
+1. Download the `AutoDesk_Package_Tool.ps1` file to any directory.
+2. Open **PowerShell** with **Administrator** privileges.
+3. Navigate to the directory where the script is located.
 
-Navigate to the directory where AutoDesk_Package_Tool.ps1 is located and execute AutoDesk_Package_Tool.ps1 file.
+Run the script using one of the following commands:
+
+```powershell
 .\AutoDesk_Package_Tool.ps1
-or to bypass if scripts is disabled on this system
-powershell.exe  -ExecutionPolicy Bypass -File '.\AutoDesk_Package_Tool.ps1'
+```
+
+Or, if script execution is disabled:
+
+```powershell
+powershell.exe -ExecutionPolicy Bypass -File '.\AutoDesk_Package_Tool.ps1'
+```
+
 <img width="694" alt="Powershell1" src="https://github.com/user-attachments/assets/1728383b-ca12-4672-9859-f8fae9d6b329" />
 
-shouse from Autodesk packages in the C:\Windows\Temp\AutoDesk\ folder, by selecting a number and then hit Enter key.
+4. Choose from the Autodesk packages listed in the `C:\Windows\Temp\AutoDesk\` folder by entering the corresponding number and pressing **Enter**.
 
 <img width="695" alt="powershell3" src="https://github.com/user-attachments/assets/bbe4acd8-239b-4974-917f-57ddda2c7cc1" />
 
-The script will now compress the files and generate a appname_IntuneInfo.txt file with all nessasary information u need to crate a Intune Application
+5. The script will compress the files and generate an `AppName_IntuneInfo.txt` file containing all the necessary information you need to create an Intune Application.
 
 
