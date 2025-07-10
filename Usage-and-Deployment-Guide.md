@@ -37,11 +37,9 @@ Run the script using one of the following commands:
 
 Or, if script execution is disabled:
 
-```powershell
+```
 powershell.exe -ExecutionPolicy Bypass -File '.\AutoDesk_Package_Tool.ps1'
 ```
-
-<img width="694" alt="Powershell1" src="https://github.com/user-attachments/assets/1728383b-ca12-4672-9859-f8fae9d6b329" />
 
 4. Choose from the Autodesk packages listed in the `C:\Windows\Temp\AutoDesk\` folder by entering the corresponding number and pressing **Enter**.
 
